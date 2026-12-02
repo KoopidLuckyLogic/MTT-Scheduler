@@ -101,7 +101,7 @@ that Friday's usual tournaments disappear from the Weekly tab and every other vi
 by design, not a bug.
 
 The exception is a series that runs *alongside* the regular tournaments rather than in place
-of them — Lucky Sevens is a slot tournament series, for example. Give that `SERIES` entry
+of them — the Happy Holidays slot tournaments, for example. Give that `SERIES` entry
 `standsDown:false` and the weekly ring keeps running on its days as normal.
 
 ### Prizing
