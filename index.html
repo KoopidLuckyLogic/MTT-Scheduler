@@ -664,7 +664,7 @@ window.__VI_FAIL__ = function(detail){
  * ========================================================================== */
 
 const CONFIG = {
-  lastUpdated: "2026-12-18",   // shown in the footer so players know it's current
+  lastUpdated: "2026-12-30",   // shown in the footer so players know it's current
   horizonDays: 35,             // how far ahead recurring weekly events are generated
   liveGraceMins: 20            // how long an event stays flagged "Running now" after start
 };
@@ -1147,16 +1147,17 @@ const SERIES = [
   {
     id:"holiday-freerolls-2026", name:"Holiday MTT Freerolls", short:"HOLIDAY FREEROLLS", accent:"orange",
     standsDown:false,   // one extra daily freeroll; the regular MTT schedule keeps running
-    start:"2026-12-25", end:"2026-12-30",
-    blurb:"A free MTT every day from Christmas Day to December 30 at 5 PM ET, with a 5M prize pool. " +
-          "Open to all players, no buy-in needed.",
+    start:"2026-12-25", end:"2026-12-31",
+    blurb:"A free MTT every day from Christmas Day to December 30 at 5 PM ET, with a 5M prize pool, " +
+          "then the 100M GTD New Year's Freeroll on December 31. Open to all players, no buy-in needed.",
     events:[
       { name:"Holiday Freeroll", date:"2026-12-25", time:"17:00", tz:"America/New_York", buyIn:0, currency:"Chips", prizePool:5000000, prizes:{ participation:null, winner:null, extra:null }, notes:"Open to all players. 5M prize pool" },
       { name:"Holiday Freeroll", date:"2026-12-26", time:"17:00", tz:"America/New_York", buyIn:0, currency:"Chips", prizePool:5000000, prizes:{ participation:null, winner:null, extra:null }, notes:"Open to all players. 5M prize pool" },
       { name:"Holiday Freeroll", date:"2026-12-27", time:"17:00", tz:"America/New_York", buyIn:0, currency:"Chips", prizePool:5000000, prizes:{ participation:null, winner:null, extra:null }, notes:"Open to all players. 5M prize pool" },
       { name:"Holiday Freeroll", date:"2026-12-28", time:"17:00", tz:"America/New_York", buyIn:0, currency:"Chips", prizePool:5000000, prizes:{ participation:null, winner:null, extra:null }, notes:"Open to all players. 5M prize pool" },
       { name:"Holiday Freeroll", date:"2026-12-29", time:"17:00", tz:"America/New_York", buyIn:0, currency:"Chips", prizePool:5000000, prizes:{ participation:null, winner:null, extra:null }, notes:"Open to all players. 5M prize pool" },
-      { name:"Holiday Freeroll", date:"2026-12-30", time:"17:00", tz:"America/New_York", buyIn:0, currency:"Chips", prizePool:5000000, prizes:{ participation:null, winner:null, extra:null }, notes:"Open to all players. 5M prize pool" }
+      { name:"Holiday Freeroll", date:"2026-12-30", time:"17:00", tz:"America/New_York", buyIn:0, currency:"Chips", prizePool:5000000, prizes:{ participation:null, winner:null, extra:null }, notes:"Open to all players. 5M prize pool" },
+      { name:"New Year's Freeroll [100M GTD]", date:"2026-12-31", time:"17:00", tz:"America/New_York", buyIn:0, currency:"Chips", prizePool:100000000, prizes:{ participation:null, winner:null, extra:null }, notes:"Open to all players. 100M Guaranteed prize pool" }
     ]
   }
 ];
